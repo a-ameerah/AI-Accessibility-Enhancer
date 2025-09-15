@@ -54,8 +54,8 @@ st.markdown("""
 
             div[data-baseweb="select"] {
             width: 680px !important;
-            min-height: 60px !important;    /* adjust width */
-            font-size: 36px !important;   /* larger text inside */
+            min-height: 60px !important;    
+            font-size: 36px !important;   
             }
 
             div[data-baseweb="select"] > div {
@@ -63,17 +63,17 @@ st.markdown("""
             }
 
             div[data-baseweb="popover"] li {
-            font-size: 30px !important;      /* Bigger text */
-            padding: 15px 20px !important;   /* More padding for height */
-            min-height: 40px !important;     /* Minimum height for options */
-            line-height: 3.0 !important;     /* Better line spacing */
+            font-size: 30px !important;     
+            padding: 15px 20px !important;   
+            min-height: 40px !important;     
+            line-height: 3.0 !important;     
             }
 
             .stAudio{
-            width: 680px !important;   /* make player wider */
+            width: 680px !important;   
             height: 50px !important;
             margin-top: 0px;
-            margin-bottom: 0px;   /* make player taller */
+            margin-bottom: 0px;   
             }
 
           
